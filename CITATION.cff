@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite the versioned release when reusing this research material."
+title: "Direction-aligned coordinate features for seismic trace interpolation with PINNslope"
+type: software
+authors:
+  - family-names: Yang
+    given-names: Pengyu
+  - family-names: Wang
+    given-names: Hairong
+version: 1.0.0
+repository-code: "https://github.com/ypypypypyp123/direction-aligned-pinnslope"
+url: "https://github.com/ypypypypyp123/direction-aligned-pinnslope/releases/tag/v1.0.0"

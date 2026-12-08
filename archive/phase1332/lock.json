@@ -1,0 +1,8 @@
+{
+  "protocol.md": "06b0d30e6bbbdec1c7cad8a297e95f87ee9a9a0c69d40d0d6e74bdd67b4612fc",
+  "optimizer.py": "33e3235da55b9fd527b7bd502628a323d1a58c9e6dc137c5237d04b1e1e3b30c",
+  "run_ablations.py": "1fc2c7d89f68a8e921932748a8eeb103498c4145077690cf1fb347bba0296ad2",
+  "line04/acquire.py": "63bb9f578326f74242d7700a8dac2093095da7cf45993fb466987b5ed5b6f487",
+  "line04/field_run.py": "d8f1c2b245ac269c917fe579d2e45b20a9d15f21cc39be809e8777d1fbaa0536",
+  "line04/protocol_lock.json": "66dc3a01f8bee4125254460a53c72e3aa7c960bc5c028ef8e933b737a98326cb"
+}

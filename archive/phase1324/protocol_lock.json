@@ -1,0 +1,10 @@
+{
+  "protocol.md": "e15c83c0d14ac6f8d897c0dd294fc9c20b6c12ec52f10a0875af5c4d21602a37",
+  "data.py": "8bddd7c776473e81884d7eb64d8ea40593dc75dbbe233e4b29956b7fa68c4f30",
+  "encoding.py": "bf2295d918ed6fba74f24eaec1c2f953713c4a72c322d21064e1ea4eb30cb1de",
+  "classic.py": "bc89c3eb2fab90772b131c29e75b54c0b7c7a019942618920345fbaef3cc6e69",
+  "train.py": "6338b8cf42df6171e3855b2177c80ff152fc55a4c7e2541c311969081b33de16",
+  "audit.py": "8c3cac5b8fadd9d66651956191beaeb1b3aa9d2d2b1020286424d59d5bb3e1ed",
+  "score.py": "b757ceae8783bac208f3bcd3abff73dbf0f0c4df6fb9dafe32c295d00bf15a5d",
+  "score_metrics.py": "f981027cdd8992f69bfd1266af4f7e4ffa6b24aa0ded9f2c08539eca578025ad"
+}
